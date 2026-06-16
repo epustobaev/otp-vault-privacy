@@ -86,4 +86,4 @@ effective date. Material changes will be reflected in the app's release notes.
 ## Contact
 
 Questions about this policy or the app's privacy practices:
-**eduardpustobaev@gmail.com**
+**edroid.support@gmail.com**
